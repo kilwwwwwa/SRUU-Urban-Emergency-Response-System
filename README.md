@@ -110,6 +110,3 @@ java -cp "bin:lib/jade.jar" projet.Lanceur
 - **KHIRAT Selma**
 
 ---
-- Integrate an A* pathfinding algorithm accounting for real-time obstacles and traffic.
-- Deploy agents across multiple distributed JADE containers.
-- Add a real-time graphical user interface (GUI) to visualize agent movements on the city grid.
