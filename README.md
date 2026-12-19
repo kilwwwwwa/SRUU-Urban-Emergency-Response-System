@@ -1,8 +1,8 @@
-# SRUU — Urban Emergency Response System (Multi-Agent System) 🚑
+# SRUU — Urban Emergency Response System (Multi-Agent System)
 
 **SRUU** (*Système de Réponse aux Urgences Urbaines*) is a Multi-Agent System developed with **JADE** (Java Agent Development Framework) to simulate and coordinate urban emergency interventions on a 2D grid.
 
-This project was built as part of the **Multi-Agent Systems** module.
+This project was built as part of the **Multi-Agent Systems** module at the *Higher Institute of Sciences (HIS)* — Master 2 in Data and Web Engineering.
 
 ---
 
@@ -106,7 +106,12 @@ java -cp "bin:lib/jade.jar" projet.Lanceur
 ---
 
 ## Authors
-- **BOUDIAF Abderezak**
 - **KHIRAT Selma**
+- **BOUDIAF Abderezak**
 
 ---
+
+## Future Improvements
+- Integrate an A* pathfinding algorithm accounting for real-time obstacles and traffic.
+- Deploy agents across multiple distributed JADE containers.
+- Add a real-time graphical user interface (GUI) to visualize agent movements on the city grid.
