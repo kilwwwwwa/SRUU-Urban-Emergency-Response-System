@@ -1,0 +1,25 @@
+Run configuration pour le projet : 
+**********************************
+
+Scenario 1:
+----------
+
+-gui -agents dispatcher:projet.DispatcherAgent;logger:projet.LoggerAgent;trafic:projet.TraficAgent;coord:projet.CoordinateurAgent;amb1:projet.AmbulanceAgent(10,15);amb2:projet.AmbulanceAgent(80,80);pomp1:projet.PompiersAgent(30,30);pomp2:projet.PompiersAgent(70,60);pol1:projet.PoliceAgent(50,20);cap1:projet.SensorAgent(25,70,3000,FIRE,2,1);cap2:projet.SensorAgent(65,30,3000,MEDICAL,3,1)
+
+****************************************************************
+
+Scenario 2:
+----------
+
+-gui -agents dispatcher:projet.DispatcherAgent;logger:projet.LoggerAgent;trafic:projet.TraficAgent;coord:projet.CoordinateurAgent;amb1:projet.AmbulanceAgent(10,15);pomp1:projet.PompiersAgent(30,30);pomp2:projet.PompiersAgent(70,60);pol1:projet.PoliceAgent(50,20);cap1:projet.SensorAgent(35,40,2000,FIRE,5,1);cap2:projet.SensorAgent(20,20,2500,MEDICAL,4,1);cap3:projet.SensorAgent(15,40,3000,MEDICAL,3,1)
+
+
+****************************************************************
+
+Scenario 3
+---------
+
+-gui -agents dispatcher:projet.DispatcherAgent;logger:projet.LoggerAgent;trafic:projet.TraficAgent;coord:projet.CoordinateurAgent;amb1:projet.AmbulanceAgent(10,15);amb2:projet.AmbulanceAgent(80,80);pomp1:projet.PompiersAgent(30,30);pomp2:projet.PompiersAgent(70,60);pol1:projet.PoliceAgent(50,20);pol2:projet.PoliceAgent(40,75);cap1:projet.SensorAgent(25,25,10000,RANDOM,0,6);cap2:projet.SensorAgent(65,70,12000,RANDOM,0,5)
+
+
+****************************************************************

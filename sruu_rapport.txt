@@ -1,0 +1,31 @@
+==========================================================
+ RAPPORT INTERMEDIAIRE SRUU
+==========================================================
+Généré à              : 18:31:10.207
+Durée de simulation   : 30.21 s
+Événements journalisés: 23
+
+Incidents total       : 2
+  résolus             : 2
+  non résolus         : 0
+  en cours            : 0
+
+Temps de réponse moyen (alerte -> 1re unité sur place) : 3.24 s
+  min / max          : 2.98 s / 3.50 s
+Temps de résolution moyen (alerte -> incident clos)    : 7.34 s
+
+Abandons (ABORT)      : 0
+Réaffectations        : 0
+Corridors ouverts     : 3
+Alertes saturation    : 0
+
+Par type :
+  MEDICAL              1 incident(s), 1 résolu(s)
+  FIRE                 1 incident(s), 1 résolu(s)
+
+Détail :
+  incident     type                 grav etat       reponse_s  resol_s    abd  reaf
+  INC-c852e4   MEDICAL              3    RESOLU     3.50       6.58       0    0   
+  INC-784be6   FIRE                 2    RESOLU     2.98       8.10       0    0   
+
+Incidents non résolus / en cours : aucun

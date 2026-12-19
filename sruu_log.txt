@@ -1,0 +1,26 @@
+# SRUU - journal des incidents
+# horodatage ; evenement ; incident ; emetteur ; details
+18:30:40.172 ; LOGGER_START         ; -            ; logger       ; Enregistreur initialisé en mode passif
+18:30:43.231 ; NEW_INCIDENT         ; INC-c852e4   ; dispatcher   ; type=MEDICAL sev=3 pos=(65.00,30.00) missions=1
+18:30:43.242 ; CFP_SENT             ; INC-c852e4   ; dispatcher   ; mission=INC-c852e4:MEDICAL tour=1 candidats=4
+18:30:43.244 ; NEW_INCIDENT         ; INC-784be6   ; dispatcher   ; type=FIRE sev=2 pos=(25.00,70.00) missions=2
+18:30:43.246 ; CFP_SENT             ; INC-784be6   ; dispatcher   ; mission=INC-784be6:FIRE tour=1 candidats=2
+18:30:43.249 ; CFP_SENT             ; INC-784be6   ; dispatcher   ; mission=INC-784be6:PERIMETER tour=1 candidats=1
+18:30:43.262 ; ASSIGNED             ; INC-c852e4   ; dispatcher   ; mission=INC-c852e4:MEDICAL unite=amb2 U=6.80 offres=[pomp2:2.00 amb1:6.51 amb2:6.80 pomp1:1.70]
+18:30:43.267 ; UNITS_RESERVED       ; INC-784be6   ; dispatcher   ; mission=INC-784be6:FIRE essai=0
+18:30:43.270 ; ASSIGNED             ; INC-784be6   ; dispatcher   ; mission=INC-784be6:PERIMETER unite=pol1 U=7.59 offres=[pol1:7.59]
+18:30:43.277 ; CORRIDOR_OPEN        ; INC-c852e4   ; trafic       ; mission=INC-c852e4:MEDICAL timeout_ms=6000
+18:30:43.292 ; CORRIDOR_OPEN        ; INC-784be6   ; trafic       ; mission=INC-784be6:PERIMETER timeout_ms=6000
+18:30:43.782 ; CFP_SENT             ; INC-784be6   ; dispatcher   ; mission=INC-784be6:FIRE tour=2 candidats=2
+18:30:43.786 ; ASSIGNED             ; INC-784be6   ; dispatcher   ; mission=INC-784be6:FIRE unite=pomp1 U=7.65 offres=[pomp1:7.65 pomp2:7.32]
+18:30:43.797 ; CORRIDOR_OPEN        ; INC-784be6   ; trafic       ; mission=INC-784be6:FIRE timeout_ms=6000
+18:30:46.219 ; ARRIVED              ; INC-784be6   ; dispatcher   ; mission=INC-784be6:PERIMETER unite=pol1 pos=(25.00,70.00)
+18:30:46.221 ; PERIMETER_SECURED    ; INC-784be6   ; dispatcher   ; mission=INC-784be6:PERIMETER unite=pol1
+18:30:46.733 ; ARRIVED              ; INC-c852e4   ; dispatcher   ; mission=INC-c852e4:MEDICAL unite=amb2 pos=(65.00,30.00)
+18:30:46.734 ; ARRIVED              ; INC-784be6   ; dispatcher   ; mission=INC-784be6:FIRE unite=pomp1 pos=(25.00,70.00)
+18:30:49.808 ; MISSION_DONE         ; INC-784be6   ; dispatcher   ; mission=INC-784be6:FIRE unite=pomp1
+18:30:49.810 ; MISSION_DONE         ; INC-c852e4   ; dispatcher   ; mission=INC-c852e4:MEDICAL unite=amb2
+18:30:49.811 ; INCIDENT_RESOLVED    ; INC-c852e4   ; dispatcher   ; duree_s=6.59
+18:30:49.814 ; HOSPITAL_ROUTING     ; INC-c852e4   ; coord        ; mission=INC-c852e4:MEDICAL hopital=Hopital_Centre lits_restants=1
+18:30:51.344 ; MISSION_DONE         ; INC-784be6   ; dispatcher   ; mission=INC-784be6:PERIMETER unite=pol1
+18:30:51.346 ; INCIDENT_RESOLVED    ; INC-784be6   ; dispatcher   ; duree_s=8.10
